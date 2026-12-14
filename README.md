@@ -5,7 +5,7 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · oussamaissm</sub></p>
 <h1>Oussama Ismaili</h1>
-<h2>Frontend or full-stack engineer</h2>
+<h2>AI engineer</h2>
 <p>Building useful software and sharing the work in public.</p>
 <p><strong>● Building and sharing work in public</strong></p>
 
@@ -22,7 +22,7 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Python · Jupyter Notebook · HTML</p></td>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Python · Jupyter Notebook · AI Agent · LangGraph · LangChain · Google ADK · UIPath</p></td>
 <td width="33%" valign="top"><h3>Public proof</h3><p>5 repositories · 0 stars</p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>92 contributions · 16 active days</p></td>
 </tr>
